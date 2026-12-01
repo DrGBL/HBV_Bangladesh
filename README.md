@@ -1,4 +1,6 @@
 # HBV_Bangladesh
+[![DOI](https://zenodo.org/badge/github/1479581835.svg)](https://doi.org/10.5281/zenodo.24724930)
+
 Code for the analysis of the Bangladeshi vaccination genetics cohort published in Nature Genetics.
 
 Code for all analyses described in the paper are made available here. No changes were made to the code except for removing local paths (now named variables at the top of each scripts), and removal of pieces of codes that did not make it to final analyses.
